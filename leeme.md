@@ -1,8 +1,9 @@
 ## Ramirez Azul NC 0441
 # NL 47 : Predicción de Velocidad de Descarga (Regresión Lineal) 📶
 ## Situación: Un administrador de red quiere predecir la velocidad de descarga (Mbps) según la cantidad de usuarios conectados. Para lograrlo, entrenaremos un modelo de aprendizaje supervisado (Regresión Lineal) con datos simulados.
-![alt text](image.png)
 
+![alt text](image.png)
+![alt text](image-6.png)
 ## El código
 ![alt text](image-1.png)
 
